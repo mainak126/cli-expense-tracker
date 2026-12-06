@@ -1,14 +1,76 @@
-[
-    {
-        "date": "2026-12-06",
-        "category": "Food",
-        "amount": 5666.0,
-        "note": "jjhjhhbjhhvc"
-    },
-    {
-        "date": "2026-12-06",
-        "category": "Travel",
-        "amount": 552.0,
-        "note": "vhvjhds"
-    }
-]
+1. Add Expense
+2. View All Expenses
+3. View Summary
+4. Exit
+Choose an option (1-4): 1
+Enter amount: 3000
+Enter category (e.g., Food, Travel, Bills): Travel
+Enter a short note: 3 days
+Expense saved successfully!
+
+1. Add Expense
+2. View All Expenses
+3. View Summary
+4. Exit
+Choose an option (1-4): 1
+Enter amount: 2000
+Enter category (e.g., Food, Travel, Bills): food
+Enter a short note: 3 days fooding
+Expense saved successfully!
+
+1. Add Expense
+2. View All Expenses
+3. View Summary
+4. Exit
+Choose an option (1-4): 1000
+Invalid choice. Please enter 1, 2, 3, or 4.
+
+1. Add Expense
+2. View All Expenses
+3. View Summary
+4. Exit
+Choose an option (1-4): 1
+Enter amount: 1000
+Enter category (e.g., Food, Travel, Bills): extra
+Enter a short note: other
+Expense saved successfully!
+
+1. Add Expense
+2. View All Expenses
+3. View Summary
+4. Exit
+Choose an option (1-4): 2
+
+--- All Expenses ---
+Date         | Category     | Amount     | Note
+-------------------------------------------------------
+2026-12-06   | Food         | 5666.00    | jjhjhhbjhhvc
+2026-12-06   | Travel       | 552.00     | vhvjhds
+2026-12-06   | Travel       | 8000.00    | For going to Puri
+2026-12-06   | Room rent    | 3000.00    | 3 days
+2026-12-06   | Food         | 2000.00    | to eating
+2026-12-06   | Travel       | 3000.00    | 3 days
+2026-12-06   | Food         | 2000.00    | 3 days fooding
+2026-12-06   | Extra        | 1000.00    | other
+
+1. Add Expense
+2. View All Expenses
+3. View Summary
+4. Exit
+Choose an option (1-4): 3
+
+--- Spending Summary ---
+Total Spent: 25218.00
+
+Food: 9666.00
+Travel: 11552.00
+Room rent: 3000.00
+Extra: 1000.00
+
+1. Add Expense
+2. View All Expenses
+3. View Summary
+4. Exit
+Choose an option (1-4): 4
+Goodbye!
+PS C:\Users\maina\expense-tracker> 
